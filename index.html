@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- ═══ SIDEBAR ═══ -->
+  <aside class="sidebar">
+    <div class="avatar-wrap">
+      <img src="images/profile.jpg" alt="Toon">
+      <div class="status-dot"></div>
+    </div>
+    <div class="sidebar-name">นิธิวดี โพธิ์พันเหมือน</div>
+    <div class="sidebar-nick">ตูน</div>
+    <div class="sidebar-role">Business Analyst</div>
+    <div class="sidebar-divider"></div>
+    <div class="contact-list">
+
+      <div class="contact-item">
+        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+        <div class="contact-info">
+          <span class="contact-label">อีเมล</span>
+          <span class="contact-value">nithiwadee.ph@gmail.com</span>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+        <div class="contact-info">
+          <span class="contact-label">เบอร์โทรศัพท์</span>
+          <span class="contact-value">096-912-0572</span>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon"><i class="fas fa-cake-candles"></i></div>
+        <div class="contact-info">
+          <span class="contact-label">วันเกิด</span>
+          <span class="contact-value">15 สิงหาคม 2004</span>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon"><i class="fas fa-location-dot"></i></div>
+        <div class="contact-info">
+          <span class="contact-label">ที่อยู่</span>
+          <span class="contact-value">142/2 ม.2 ต.สนามชัย อ.เมือง จ.สุพรรณบุรี 72000</span>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon"><i class="fas fa-graduation-cap"></i></div>
+        <div class="contact-info">
+          <span class="contact-label">มหาวิทยาลัย</span>
+          <span class="contact-value">มหาวิทยาลัยเกษตรศาสตร์</span>
+        </div>
+      </div>
+
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-socials">
+      <a href="https://github.com/Nithiwadee-hub" target="_blank" class="social-btn" title="GitHub">
+        <i class="fab fa-github"></i>
+      </a>
+    </div>
+  </aside>
+
+  <!-- ═══ MAIN ═══ -->
+  <main class="main">
+
+    <nav class="tab-nav">
+      <button class="tab-btn active" data-tab="about">About</button>
+      <button class="tab-btn" data-tab="resume">Resume</button>
+      <button class="tab-btn" data-tab="projects">Projects</button>
+      <button class="tab-btn" data-tab="certificates">Certificates</button>
+      <button class="tab-btn" data-tab="contact">Contact</button>
+    </nav>
+
+    <!-- ABOUT -->
+    <div class="panel active" id="tab-about">
+      <div class="card">
+        <h2 class="section-title">About Me</h2>
+        <div class="title-bar"></div>
+        <p class="body-text">นักศึกษาสาขาเทคโนโลยีสารสนเทศชั้นปีที่ 3 ที่มีความสนใจในด้าน Business Analysis
+          มีทักษะในการรวบรวม Requirement และวิเคราะห์ข้อมูลเพื่อหา Solution ที่ตอบโจทย์ธุรกิจ
+          พร้อมที่จะเรียนรู้กระบวนการทำงานจริงและช่วยขับเคลื่อนโครงการให้สำเร็จ</p>
+        <br>
+        <p class="body-text">มีทักษะการสื่อสารที่ดี สามารถจับใจความสำคัญจากผู้ใช้งาน
+          และเปลี่ยนความต้องการทางธุรกิจให้เป็น Functional Specifications ที่ชัดเจน เป็นคนช่างสังเกต
+          และมีทักษะการคิดเชิงวิพากษ์ เพื่อประเมินความคุ้มค่าและผลกระทบของ Solution ก่อนเริ่มพัฒนา</p>
+        <div class="quote-block">
+          <p class="quote-text">" ไม่มีคำว่าสายสำหรับการเริ่มต้นใหม่ อย่าหยุดพัฒนาตัวเอง."</p>
+        </div>
+      </div>
+      <div class="card">
+        <h2 class="section-title">What I'm Doing</h2>
+        <div class="title-bar"></div>
+        <div class="doing-grid">
+          <div class="doing-card">
+            <div class="doing-icon">📱</div>
+            <div>
+              <div class="doing-title">Mobile Apps</div>
+              <div class="doing-desc">การพัฒนาแอปพลิเคชันมือถือที่ใช้งานได้และเป็นมิตรกับผู้ใช้สําหรับ Android
+                โดยเน้นที่อินเทอร์เฟซที่ราบรื่นและตรรกะที่มีประสิทธิภาพ.</div>
+            </div>
+          </div>
+          <div class="doing-card">
+            <div class="doing-icon">🌐</div>
+            <div>
+              <div class="doing-title">Web Development</div>
+              <div class="doing-desc">การพัฒนาเว็บไซต์ที่ตอบสนองได้ดีกับอุปกรณ์ต่างๆ พร้อมกับเน้นโค้ดที่สะอาด
+                ประสิทธิภาพ และเทคโนโลยีเว็บสมัยใหม่.</div>
+            </div>
+          </div>
+          <div class="doing-card">
+            <div class="doing-icon">🎨</div>
+            <div>
+              <div class="doing-title">UI/UX Design</div>
+              <div class="doing-desc">การออกแบบ interface ที่สะอาดตาและใช้งานง่ายโดยใช้ Figma
+                โดยให้ความสําคัญกับประสบการณ์ของผู้ใช้และลําดับชั้นของภาพ.</div>
+            </div>
+          </div>
+          <div class="doing-card">
+            <div class="doing-icon">🧠</div>
+            <div>
+              <div class="doing-title">Problem Solving</div>
+              <div class="doing-desc">เป็นทักษะที่สำคัญในยุคปัจจุบัน ซึ่งสามารถระบุปัญหา วิเคราะห์
+                และออกแบบวิธีการแก้ไขปัญหาได้อย่างมีประสิทธิภาพ.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RESUME -->
+<div class="panel" id="tab-resume">
+  <div class="resume-grid">
+
+    <!-- LEFT -->
+    <div>
+      <div class="card">
+        <h2 class="section-title">Education</h2>
+        <div class="title-bar"></div>
+
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-year">2565 – ปัจจุบัน</div>
+            <div class="tl-title">สาขาเทคโนโลยีสารสนเทศ</div>
+            <div class="tl-place">มหาวิทยาลัยเกษตรศาสตร์</div>
+            <div class="tl-desc">เกรดเฉลี่ย 2.66 </div>
+            <a href="images/Official Transcript.pdf" target="_blank" class="btn-transcript">
+              View Transcript
+            </a>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-year">2563 – 2565</div>
+            <div class="tl-title">โรงเรียนมัธยม</div>
+            <div class="tl-place">โรงเรียนสงวนหญิง</div>
+            <div class="tl-desc">คณิตศาสตร์ - ภาษาอังกฤษ</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-eyebrow">Experience</div>
+        <h2 class="section-title">Activities</h2>
+        <div class="title-bar"></div>
+
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-year">2025</div>
+            <div class="tl-title">Mobile Application Development</div>
+            <div class="tl-place">Kasetsart University</div>
+            <div class="tl-desc">
+              Developed <b>vybtunes_project</b> using VS Code & Firebase
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div>
+      <div class="card">
+        <h2 class="section-title">Skills</h2>
+        <div class="title-bar"></div>
+
+        <!-- Programming -->
+        <div class="skill-box">
+          <div class="skill-title">Programming Languages</div>
+
+          <div class="skill-level clean">Advanced</div>
+          <div class="skill-tags">
+            <span class="tag active">HTML / CSS</span>
+          </div>
+
+          <div class="skill-level clean">Familiar</div>
+          <div class="skill-tags">
+            <span class="tag">SQL</span>
+            <span class="tag">Python</span>
+            <span class="tag">Dart</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Java</span>
+            <span class="tag">C / C++</span>
+          </div>
+        </div>
+
+        <!-- Database -->
+        <div class="skill-box">
+          <div class="skill-title">Databases</div>
+
+          <div class="skill-level clean">Familiar</div>
+          <div class="skill-tags">
+            <span class="tag">MySQL</span>
+            <span class="tag">Firebase</span>
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-box">
+          <div class="skill-title">Tools & Technologies</div>
+
+          <div class="skill-level clean">Advanced</div>
+          <div class="skill-tags">
+            <span class="tag active">VS Code</span>
+            <span class="tag active">Figma</span>
+            <span class="tag active">Canva</span>
+          </div>
+
+          <div class="skill-level clean">Familiar</div>
+          <div class="skill-tags">
+            <span class="tag">GitHub</span>
+            <span class="tag">Docker</span>
+            <span class="tag">draw.io</span>
+          </div>
+        </div>
+
+        <!-- Language -->
+        <div class="skill-box">
+          <div class="skill-title">Languages</div>
+
+          <div class="skill-level clean">Native</div>
+          <div class="skill-tags">
+            <span class="tag active">Thai</span>
+          </div>
+
+          <div class="skill-level clean">Intermediate</div>
+          <div class="skill-tags">
+            <span class="tag">English</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+
+    <!-- PROJECTS -->
+     <div class="panel" id="tab-projects">
+  <div class="card">
+    <h2 class="section-title">Projects</h2>
+    <div class="title-bar"></div>
+
+    <div class="projects-grid">
+
+      <!-- 📄 PDF 1 -->
+      <a href="files/การวิเคราะห์และเก็บรวบรวมความต้องการของระบบสารสนเทศ.pdf" target="_blank" class="proj-card">
+        <div class="proj-thumb pdf-preview">
+  <iframe src="files/การวิเคราะห์และเก็บรวบรวมความต้องการของระบบสารสนเทศ.pdf"></iframe>
+</div>
+        <div class="proj-body">
+          <span class="proj-badge">Document</span>
+          <div class="proj-title">System Analysis Report</div>
+          <div class="proj-desc">เอกสาร การวิเคราะห์และเก็บรวบรวมความต้องการของระบบสารสนเทศ.pdf</div>
+          <div class="proj-stack">
+            <span class="stack-chip">Requirement</span>
+            <span class="stack-chip">Analysis</span>
+          </div>
+          <div class="proj-link-row">
+            <span class="proj-link">📄 View PDF</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- 📄 PDF 2 -->
+      <a href="files/ระบบจองคอร์ดแบดมินตันออนไลน์.pdf" target="_blank" class="proj-card">
+        <div class="proj-thumb pdf-preview">
+  <iframe src="files/ระบบจองคอร์ดแบดมินตันออนไลน์.pdf"></iframe>
+</div>
+        <div class="proj-body">
+          <span class="proj-badge">Document</span>
+          <div class="proj-title">System  & Design Document</div>
+          <div class="proj-desc">เอกสารการวิเคราะห์และการออกแบบ ระบบจองคอร์ดแบดมินตันออนไลน์ มหาวิทยาลัยเกษตรศาสตร์ วิทยาเขตกำแพงแสน</div>
+          <div class="proj-stack">
+            <span class="stack-chip">การวิเคราะห์และการออกแบบ</span>
+            <span class="stack-chip">Requirement & Design</span>
+          </div>
+          <div class="proj-link-row">
+            <span class="proj-link">📄 View PDF</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- 🌐 Website -->
+      <a href="https://69c59957358c9f50d3da34c3--lovely-cocada-b80d96.netlify.app/" target="_blank" class="proj-card">
+       <div class="proj-thumb">
+  <img src="https://image.thum.io/get/width/800/https://69c59957358c9f50d3da34c3--lovely-cocada-b80d96.netlify.app/" />
+</div>
+        <div class="proj-body">
+          <span class="proj-badge">Web App</span>
+          <div class="proj-title">Badminton Court Booking</div>
+          <div class="proj-desc">ระบบจองคอร์ดแบดมินตันออนไลน์ สามารถเลือกเวลาและจัดการการจองได้</div>
+          <div class="proj-stack">
+            <span class="stack-chip">HTML</span>
+            <span class="stack-chip">CSS</span>
+            <span class="stack-chip">JavaScript</span>
+          </div>
+          <div class="proj-link-row">
+            <span class="proj-link">🌐 Live Website</span>
+          </div>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</div>
+    
+
+
+    <!-- CERTIFICATES -->
+    <div class="panel" id="tab-certificates">
+      <div class="card">
+        <h2 class="section-title">Certificates</h2>
+        <div class="title-bar"></div>
+
+        <div class="cert-list">
+
+          <!-- JAVA -->
+          <div class="cert-row">
+            <div class="cert-left">
+              <div class="cert-logo"><i class="fab fa-java"></i></div>
+              <div>
+                <div class="cert-type">JAVA</div>
+                <div class="cert-title">Java (Basic)</div>
+                <div class="cert-org">HackerRank</div>
+              </div>
+            </div>
+            <div class="cert-right">
+              <span class="cert-year">2025</span>
+              <a href="#" onclick="openCert('certification/JavaScript (Basic) Certificate.png'); return false;"> <i
+                  class="fas fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- JS -->
+          <div class="cert-row">
+            <div class="cert-left">
+              <div class="cert-logo"><i class="fab fa-js"></i></div>
+              <div>
+                <div class="cert-type">JAVASCRIPT</div>
+                <div class="cert-title">JavaScript (Basic)</div>
+                <div class="cert-org">HackerRank</div>
+              </div>
+            </div>
+            <div class="cert-right">
+              <span class="cert-year">2025</span>
+              <a href="#" onclick="openCert('certification/JavaScript (Intermediate) Certificate.png'); return false;">
+                <i class="fas fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- SQL -->
+          <div class="cert-row">
+            <div class="cert-left">
+              <div class="cert-logo"><i class="fas fa-database"></i></div>
+              <div>
+                <div class="cert-type">SQL</div>
+                <div class="cert-title">SQL (Basic)</div>
+                <div class="cert-org">HackerRank</div>
+              </div>
+            </div>
+            <div class="cert-right">
+              <span class="cert-year">2024</span>
+              <a href="#" onclick="openCert('certification/SQL (Basic) Certificate.png'); return false;">
+                <i class="fas fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+    <!-- CONTACT -->
+     <div class="panel" id="tab-contact">
+  <div class="card">
+    <h2 class="section-title">Contact Information</h2>
+    <div class="title-bar"></div>
+
+    <div class="contact-info-grid">
+
+      <div class="contact-info-card">
+        <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+        <div>
+          <div class="ci-label">Email</div>
+          <a href="mailto:nithiwadee.ph@gmail.com" class="ci-value">
+            nithiwadee.ph@gmail.com
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-info-card">
+        <div class="ci-icon"><i class="fas fa-phone"></i></div>
+        <div>
+          <div class="ci-label">Phone</div>
+          <a href="tel:0969120572" class="ci-value">
+            096-912-0572
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-info-card">
+        <div class="ci-icon"><i class="fab fa-github"></i></div>
+        <div>
+          <div class="ci-label">GitHub</div>
+          <a href="https://github.com/Nithiwadee-hub" target="_blank" class="ci-value">
+            github.com/Nithiwadee-hub
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+  
+
+
+  </main>
+
+  <script>
+    const tabs = document.querySelectorAll('.tab-btn');
+    const panels = document.querySelectorAll('.panel');
+
+    function activateTab(target) {
+      tabs.forEach(t => t.classList.remove('active'));
+      panels.forEach(p => p.classList.remove('active'));
+      document.querySelector(`[data-tab="${target}"]`).classList.add('active');
+      document.getElementById('tab-' + target).classList.add('active');
+      if (target === 'resume') animateBars();
+    }
+
+    tabs.forEach(btn => btn.addEventListener('click', () => activateTab(btn.dataset.tab)));
+
+    function animateBars() {
+      setTimeout(() => {
+        document.querySelectorAll('.skill-bar-fill').forEach(bar => {
+          const w = bar.dataset.w;
+          bar.style.width = w + '%';
+          bar.classList.add('animate');
+        });
+      }, 80);
+    }
+
+  </script>
+  <script>
+    function openCert(src) {
+      document.getElementById("certModal").style.display = "flex";
+      document.getElementById("certImg").src = src;
+    }
+
+    function closeCert() {
+      document.getElementById("certModal").style.display = "none";
+    }
+  </script>
+  <div id="certModal" class="cert-modal">
+    <span class="close-btn" onclick="closeCert()">&times;</span>
+    <img id="certImg">
+  </div>
+</body>
+
+
+</html>
